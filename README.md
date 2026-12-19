@@ -4,7 +4,7 @@
 
 ### An App For Healthy And Nutritious Food Recipes
 
-What is the best recipe & nutrition? View the recipes from [edamam´s API](https://developer.edamam.com/) and search for the best food. 
+Search sample recipes from the free [DummyJSON Recipes API](https://dummyjson.com/docs/recipes), including images, ingredients, tags and calories per serving. No API key is required. The sample dataset is limited and tags are not verified dietary or allergy labels.
 
 ### Design
 
