@@ -8,7 +8,13 @@ Search sample recipes from the free [DummyJSON Recipes API](https://dummyjson.co
 
 ### Design
 
-![recipe](src/recipe.png)
+A responsive recipe search with an editorial serif typeface, forest green accents, large food photography, cooking times, difficulty, portions and expandable ingredients.
+
+[View the live demo](https://recipe-api-blush.vercel.app/)
+
+Original design (2020):
+
+![Original recipe search design](src/recipe.png)
 
 ## `Tech Stack`
 

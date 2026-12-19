@@ -8,7 +8,11 @@ const recipe = {
   ingredients: ['Tomatoes'],
   caloriesPerServing: 200,
   image: 'https://example.com/salad.jpg',
-  tags: ['Salad']
+  tags: ['Salad'],
+  prepTimeMinutes: 10,
+  cookTimeMinutes: 5,
+  difficulty: 'Easy',
+  servings: 2
 };
 
 const respond = recipes => Promise.resolve({
@@ -31,9 +35,13 @@ test('loads recipes and displays ingredients and calories per serving', async ()
   const { findByText, getByText } = render(<App />);
   expect(await findByText('Test Salad')).toBeInTheDocument();
   expect(global.fetch).toHaveBeenCalledWith('https://dummyjson.com/recipes/search?q=salad');
-  expect(getByText('200 Kcal per serving')).toBeInTheDocument();
-  fireEvent.click(getByText('Show ingredients'));
-  expect(getByText('Tomatoes')).toBeInTheDocument();
+  expect(getByText('200 kcal / serving')).toBeInTheDocument();
+  expect(getByText('15 min · Easy')).toBeInTheDocument();
+  expect(getByText('2 servings')).toBeInTheDocument();
+  fireEvent.click(getByText('View ingredients'));
+  expect(getByText('Tomatoes')).toBeVisible();
+  fireEvent.click(getByText('Hide ingredients'));
+  expect(getByText('Tomatoes')).not.toBeVisible();
 });
 
 test('searches and handles zero results', async () => {
