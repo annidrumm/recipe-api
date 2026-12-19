@@ -1,38 +1,39 @@
 # Recipe Search
 
-> Side project using a free API 
+A small side project I built to explore working with a public API in React. The idea was to make finding new recipes simple and inspiring.
 
-### An App For Healthy And Nutritious Food Recipes
+[View live demo ↗](https://recipe-api-blush.vercel.app/)
 
-Search sample recipes from the free [DummyJSON Recipes API](https://dummyjson.com/docs/recipes), including images, ingredients, tags and calories per serving. No API key is required. The sample dataset is limited and tags are not verified dietary or allergy labels.
+## Features
 
-### Design
+- Search recipes by name or keyword
+- Explore ingredients and recipe details
+- View cooking time, difficulty and servings
+- Responsive design for desktop and mobile
 
-A responsive recipe search with an editorial serif typeface, forest green accents, large food photography, cooking times, difficulty, portions and expandable ingredients.
+Recipe data is provided by the free [DummyJSON Recipes API](https://dummyjson.com/docs/recipes) and is intended for demonstration purposes.
 
-[View the live demo](https://recipe-api-blush.vercel.app/)
+## Design & User Experience
 
-Original design (2020):
+I focused on a clean, simple layout with large food photography, natural colors and easy-to-read recipe details.
 
-![Original recipe search design](src/recipe.png)
+![Recipe Search — desktop and mobile preview](docs/recipe-search-preview.png)
 
-## `Tech Stack`
+## Tech Stack
 
-- API
 - React
 - React Hooks
-- CSS
-- CSS module
-- Git Workflow
-- npm
+- REST API
+- CSS Modules
 - Vercel
 
-## `Project setup`
+## Getting Started
 
-1. Clone this repository.
-2. Install all npm dependencies
+Clone the repository and use Node.js 24.
 
-   `npm install`
+```bash
+npm ci
+npm start
+```
 
-3. To run the app in development mode npm start, then open http://localhost:3000 to view it in the browser
-
+Open [http://localhost:3000](http://localhost:3000) in your browser.
