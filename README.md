@@ -2,7 +2,7 @@
 
 A small side project I built to explore working with a public API in React. The idea was to make finding new recipes simple and inspiring.
 
-[View live demo ↗](https://recipe-api-blush.vercel.app/)
+[View live demo ↗](https://daily-recipe-search.vercel.app/)
 
 ## Features
 
